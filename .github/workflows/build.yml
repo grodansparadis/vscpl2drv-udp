@@ -2,8 +2,10 @@ name: Build
 
 on:
   push:
+    branches: ['**'] # Tags are built by release.yml
   pull_request:
   workflow_dispatch:
+  workflow_call: # From release.yml
 
 jobs:
   version:
@@ -12,7 +14,7 @@ jobs:
     permissions:
       contents: write
     concurrency:
-      group: version-bump-${{ github.ref }}
+      group: version-bump-${{ github.workflow }}-${{ github.ref }}
       cancel-in-progress: false
     outputs:
       sha: ${{ steps.bump.outputs.sha || github.sha }}
@@ -95,6 +97,7 @@ jobs:
               DEBIAN_FRONTEND=noninteractive apt-get install -y \
                 build-essential \
                 cmake \
+                file \
                 git \
                 libexpat1-dev \
                 libssl-dev \

@@ -133,7 +133,9 @@ IF(EXISTS "${CMAKE_ROOT}/Modules/CPack.cmake")
   SET(CPACK_NSIS_URL_INFO_ABOUT ${APP_URL})
 
 
-    SET(CPACK_DEBIAN_PACKAGE_DEPENDS " libexpat-dev, libssl-dev ")
+    # The libraries the driver links with, found by dpkg-shlibdeps (the CI
+    # builds natively in Debian bookworm, also for the Raspberry Pi)
+    SET(CPACK_DEBIAN_PACKAGE_SHLIBDEPS ON)
     SET(CPACK_DEBIAN_PACKAGE_PRIORITY "optional")
     SET(CPACK_DEBIAN_PACKAGE_SECTION "network")
     SET(CPACK_DEBIAN_ARCHITECTURE ${CMAKE_SYSTEM_PROCESSOR})

@@ -5,8 +5,10 @@ Add each change under **Unreleased** when it is made. When a release is
 tagged, rename **Unreleased** to the version and date, and start a new
 **Unreleased** section above it.
 
-## Unreleased
+## v2026.12.1 - 2026-12-29
 
+- Packages: the Debian packages depend on the libraries the driver uses (found by dpkg-shlibdeps), not on libexpat-dev and libssl-dev; they are also in the VSCP apt repository, https://apt.vscp.org
+- CI: a version tag makes the release, with the changes, all packages and their checksums (`.github/workflows/release.yml`; run by hand it is a dry run)
 - Docs: link to the documentation at the top of the README
 - vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Build the VSCP helper logging sources (vscphelperlogging.cpp and the forwarder), which vscphelper.cpp needs since the latest vscp
