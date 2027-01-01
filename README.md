@@ -1034,4 +1034,4 @@ receiving endpoint. To save JSON results while keeping diagnostics visible:
 ---
 
 ## Copyright
-Copyright (c) 2000-2026 Ake Hedman and contributors, the VSCP Project - MIT license.
+Copyright (c) 2000-2027 Ake Hedman and contributors, the VSCP Project - MIT license.
