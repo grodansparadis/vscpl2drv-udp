@@ -28,10 +28,10 @@
 // (see tools/bump_version.sh and .github/workflows/build.yml).
 // It is reset to zero when year/month changes.
 
-#define MAJOR_VERSION       2026
-#define MINOR_VERSION       12
-#define PATCH_VERSION       2
+#define MAJOR_VERSION       2027
+#define MINOR_VERSION       1
+#define PATCH_VERSION       0
 
-#define DISPLAY_VERSION "2026.12.2"
+#define DISPLAY_VERSION "2027.1.0"
 #define COPYRIGHT       "Copyright (c) 2000-2027 Ake Hedman and contributors, the VSCP Project"
 #define COPYRIGHT_HTML  "Copyright (c) 2000-2027 Ake Hedman and contributors, the VSCP Project"
